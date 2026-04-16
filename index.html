@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <title>Untitled Document</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif; 
+            padding: 60px 20px; 
+            background-color: #fcfcfc; 
+            color: #c65c6a;
+            letter-spacing: 0.5px;
+        }
+
+        .emerald-card {
+            background: #ffffff;
+            padding: 50px 40px;
+            max-width: 500px; 
+            margin: auto;
+            border: 1px solid #ced4da; 
+            border-radius: 10px;
+
+        }
+
+        .system-header {
+            color: #963542; 
+            text-align: center;
+            margin-bottom: 40px;
+            font-weight: 700;
+            font-size: 32px;
+            letter-spacing: 1px;
+        }
+
+        .input-label {
+            font-family: sans-serif;
+            font-size: 13px;
+            font-weight: bold;
+            color: #495057; 
+            display: block;
+            margin-top: 20px;
+            letter-spacing: 1.5px;
+        }
+
+        .emerald-input {
+            width: 100%;
+            padding: 15px; 
+            margin: 10px 0px;
+            border: 1px solid #ced4da;
+            border-radius: 6px;
+            box-sizing: border-box;
+            font-family: sans-serif;
+            font-size: 15px;
+            background-color: #f8f9fa; 
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 16px;
+            background: #c65c6a; 
+            color: #ffffff;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-family: sans-serif;
+            font-weight: bold;
+            font-size: 16px;
+            margin-top: 30px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .results-section {
+            margin-top: 50px;
+            border-top: 1px solid #ced4da;
+            padding-top: 30px;
+        }
+
+        .list-header {
+            color: #d78289; 
+            font-size: 24px;
+            margin-bottom: 25px;
+            font-weight: 500;
+        }
+
+        .classmateentry {
+            background: #f9dad8; 
+            padding: 18px; 
+            margin: 12px 0px;
+            font-family: sans-serif;
+            font-size: 15px;
+            color: #963542; 
+            border-radius: 8px;
+            border: 1px solid #e9abae; 
+        }
+    </style>
+</head>
+<body>
+    <div class="emerald-card">
+        <h2 class="system-header">10 Emerald Classmate System!</h2>
+        
+        <label class="input-label">Name:</label>
+        <input type="text" id="name" class="emerald-input" placeholder="Enter Full Name">
+        
+        <label class="input-label">Section:</label>
+        <input type="text" id="section" class="emerald-input" placeholder="Enter Section">
+        
+        <label class="input-label">Favorite Subject:</label>
+        <input type="text" id="subject" class="emerald-input" placeholder="Enter Favorite Subject">
+        
+        <button class="submit-btn" py-click="add_classmate">Add Classmate</button>
+        
+        <div class="results-section">
+            <h2 class="list-header">Classmate List</h2>
+            <div id="list-container">
+                </div>
+        </div>
+    </div>
+
+    <script type="py" src="script.py"></script>
+</body>
+</html>
